@@ -1,0 +1,29 @@
+body { font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; background: #ffffff; color: #1f2328; font-size: 1.08rem; line-height: 1.65; }
+h1.title { font-size: 2.8rem; font-weight: 700; }
+h2 { margin-top: 3rem; border: 0; font-weight: 650; }
+a { color: #8a5200; }
+img { width: 100%; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 2rem 0; }
+.stat p { margin: 0; color: #57606a; }
+.num { display: block; font-size: 2.6rem; font-weight: 700; line-height: 1.2; color: #1f2328; }
+.num.lit { color: #b06a00; }
+.page-link { background: #ffffff; color: #1f2328; border-color: #d0d7de; }
+.active > .page-link, .page-link.active { background: #eda100; color: #111111; border-color: #eda100; }
+@media (max-width: 600px) { .stats { grid-template-columns: 1fr; } h1.title { font-size: 2rem; } }
+table.dataTable, table.dataTable tbody tr, table.dataTable tbody td { background: transparent !important; color: #1f2328; }
+table.dataTable thead th { color: #1f2328; border-color: #d0d7de; }
+.dataTables_wrapper, .dataTables_wrapper .dataTables_info, .dataTables_wrapper .dataTables_filter, .dataTables_wrapper .dataTables_paginate { color: #57606a !important; }
+.dataTables_filter input { background: #ffffff; color: #1f2328; border: 1px solid #d0d7de; }
+.datatables.html-widget { height: auto !important; overflow-x: auto; }
+.html-widget { margin-bottom: 1.5rem; }
+.leaflet-control { color: #222222; }
+.quarto-figure figcaption, figcaption { color: #57606a; }
+h1, h2 { font-family: inherit; }
+section.level2 { margin-top: 3rem; }
+section.level2 > h2 { margin-top: 0; }
+p code:not(.sourceCode) { background: #f3f5f7; color: #1f2328; }
+.dataTables_wrapper .dataTables_paginate .paginate_button { color: #57606a !important; }
+.dataTables_wrapper .dataTables_paginate .paginate_button.current { background: #eda100 !important; color: #111111 !important; border-color: #eda100 !important; }
+table.dataTable tbody td { border-color: #e3e6ea !important; }
+.leaflet-control-layers label { margin: 0; font-size: 0.8rem; line-height: 1.45; }
+@media (max-width: 600px) { .leaflet-control-layers-expanded { max-height: 190px; overflow-y: auto; } }
